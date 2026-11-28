@@ -1,5 +1,20 @@
 [
  {
+  "id": "PPR:PPR1379856",
+  "title": "Hybridisation, introductions and partial genetic incompatibility shape the genomic landscape of expanding brown hares in northern Europe",
+  "authors": "Fekete Z, Pimenta J, Marques JP, Farelo L, Goffart S, Alves PC, Melo-Ferreira J, Pohjoismäki JLO.",
+  "journal": "Research Square",
+  "pub_date": "2026-11-27",
+  "doi": "10.21203/rs.3.rs-11635155/v1",
+  "pmid": "",
+  "url": "https://doi.org/10.21203/rs.3.rs-11635155/v1",
+  "epmc_url": "https://europepmc.org/article/PPR/PPR1379856",
+  "abstract": "<p>Abstract</p><p>The mountain hare ( Lepus timidus ) and brown hare ( Lepus europaeus ) coexist and hybridize across parts of northern Europe, providing an opportunity to investigate the genomic consequences of secondary admixture between closely related species. We analysed 210 Finnish hares using ddRAD sequencing and compared them with reference populations of brown hares from Western Europe and mountain hares from Russia. The analysis of 143,635 informative genome-wide markers showed genetic structure for both species on a broader geographical scale, although mountain hares showed substantially weaker differentiation than brown hares along its continuous distribution range. Finnish mountain hares formed part of a broad east–west genetic continuum, whereas Finnish brown hares were clearly differentiated from Western European populations, while retaining a detectable western ancestry component in southern Finland. Hybridisation was widespread, with evidence of introgression detected in 36 brown hares and 18 mountain hares. Introgression was strongly asymmetric, with substantially higher levels of mountain hare ancestry in brown hares than vice versa. In contrast to the autosomes, both X- and Y-chromosomal genotypes remained largely species-specific and no recombinant X chromosomes were detected, suggesting that sex chromosomes contribute disproportionately to the maintenance of the species barrier. Analysis of an advanced-generation hybrid revealed extensive chromosomal mosaicism resulting from multiple generations of recombination following interspecific hybridisation. Several genomic regions showed elevated introgression while simultaneously displaying strong differentiation between Finnish and Western European brown hare populations. Candidate genes within these regions included loci associated with immune function, development, and metabolism. Our results demonstrate multiple ancestral origins and hybridisation among Finnish hares. While reproductive barriers continue to limit gene flow, especially on the sex chromosomes, introgression may have contributed locally adapted genetic variation that may have facilitated the successful expansion of brown hares into northern boreal environments.</p>",
+  "preprint": true,
+  "open_access": false,
+  "added": "2026-11-28T15:29:17+00:00"
+ },
+ {
   "id": "PPR:PPR1379215",
   "title": "Contrasting microhaplotype diversity responses of saproxylic beetles to forest management",
   "authors": "Amer NR, Krovi RS, Wierzbicka A, Jaworski T, Smolis A, Plewa R, Kadej M, Oczkowicz M, Kajtoch L.",

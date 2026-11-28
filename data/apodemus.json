@@ -1,5 +1,20 @@
 [
  {
+  "id": "MED:43102346",
+  "title": "Rodent Plant Diets Show Dimension-Specific Variation Across Contrasting Forest Habitats",
+  "authors": "Zhou F, Hao X, Zhao Y, Yao Z, Sun W, Zhang Y, Liu R, Zhang H, Luo T, Zhang D, Deng X, Zhao R, Zhang L, Yan C.",
+  "journal": "Integrative zoology",
+  "pub_date": "2026-11-27",
+  "doi": "10.1111/1749-4877.70248",
+  "pmid": "43102346",
+  "url": "https://doi.org/10.1111/1749-4877.70248",
+  "epmc_url": "https://europepmc.org/article/MED/43102346",
+  "abstract": "<p>Habitat heterogeneity can alter consumer resource use, but different components of diet may not respond in parallel. Using plant metabarcoding of stomach contents from 319 rodents across five contrasting forest habitats in Xinglong Mountain, China, we reconstructed the plant diets of rodents using both relative read abundance (RRA) and occurrence-based data and compared five dietary dimensions: composition, breadth and overlap, phylogenetic structure of consumed plants, and rodent-plant network topology. Dietary composition varied with habitat in a species-dependent manner. Within the broadly distributed Apodemus peninsulae, transect-level habitat differences were detected in occurrence-based but not RRA-based diets. Phylogenetic structure also differed among habitats, with primary coniferous forest showing weaker average phylogenetic clustering than several other habitats. By contrast, dietary breadth and overlap showed no significant habitat differences under either data representation. Network responses were metric-dependent: Most metrics showed no clear habitat signal, with only RRA-based standardized modularity showing an isolated habitat effect. Overall, habitat-associated variation was dimension-specific, expressed more clearly in dietary composition and phylogenetic structure than in aggregate breadth, overlap, or network properties. These findings indicate that aggregate dietary metrics alone may miss ecologically relevant variation in resource use and argue for integrating compositional, phylogenetic, and network perspectives when assessing consumer responses to habitat heterogeneity.</p>",
+  "preprint": false,
+  "open_access": false,
+  "added": "2026-11-28T15:29:17+00:00"
+ },
+ {
   "id": "MED:43020238",
   "title": "Molecular surveillance of Bartonella species, Coxiella burnetii, and orthohantaviruses in wild small mammals and their associated chigger mites in South Korea",
   "authors": "Kim B, Lee YJ, Woo HM, Choi JW, Choi I, Kang YM, Kwak D, Seo MG.",
