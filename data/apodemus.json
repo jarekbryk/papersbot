@@ -1,5 +1,20 @@
 [
  {
+  "id": "MED:43052195",
+  "title": "Wild Mice and Shrews as Natural Reservoirs of Emerging Tickborne Yezo Virus, Hokkaido, Japan, 2023-2025",
+  "authors": "Ito M, Ohari Y, Kojima I, Mimura Y, Mizuma K, Li J, Torisu H, Kamiyama S, Sakiyama T, Mieda H, Matsumoto N, Iijima N, Fujii E, Orba Y, Kawai K, Ohdachi SD, Matsuno K.",
+  "journal": "Emerging infectious diseases",
+  "pub_date": "2026-12-01",
+  "doi": "10.3201/eid3212.260298",
+  "pmid": "43052195",
+  "url": "https://doi.org/10.3201/eid3212.260298",
+  "epmc_url": "https://europepmc.org/article/MED/43052195",
+  "abstract": "<p>We screened 420 wild small mammals and 2,273 ticks for infections with an emerging tickborne orthonairovirus, Yezo virus, during 2023-2025 in Hokkaido, Japan. We detected virus in mice, shrews, and ticks that were closely related. Apodemus spp. mice and Sorex spp. shrews were identified as potent natural reservoirs of Yezo virus.</p>",
+  "preprint": false,
+  "open_access": false,
+  "added": "2026-12-02T02:22:42+00:00"
+ },
+ {
   "id": "MED:43102346",
   "title": "Rodent Plant Diets Show Dimension-Specific Variation Across Contrasting Forest Habitats",
   "authors": "Zhou F, Hao X, Zhao Y, Yao Z, Sun W, Zhang Y, Liu R, Zhang H, Luo T, Zhang D, Deng X, Zhao R, Zhang L, Yan C.",
