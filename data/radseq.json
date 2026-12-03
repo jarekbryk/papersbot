@@ -1,5 +1,35 @@
 [
  {
+  "id": "MED:43121814",
+  "title": "Population Genomics Reveals Divergent Lineages Across Europe in the Mire Specialist <i>Drosera rotundifolia</i>",
+  "authors": "Kuprina K, Sommer M, Kieninger H, Zörner M, Schnittler M, Bog M.",
+  "journal": "Ecology and evolution",
+  "pub_date": "2026-11-30",
+  "doi": "10.1002/ece3.74805",
+  "pmid": "43121814",
+  "url": "https://doi.org/10.1002/ece3.74805",
+  "epmc_url": "https://europepmc.org/article/MED/43121814",
+  "abstract": "<p>Genomic variation within populations reflects both past and contemporary evolutionary processes. The genetic structure of the European mire plant species is shaped by complex postglacial recolonization and recent habitat loss. Here, we investigate population genomic patterns in the carnivorous mire plant, round-leaved sundew (<i>Drosera rotundifolia</i> L.). Using ddRAD sequencing of 311 individuals from 38 populations across Europe, we detected significant genetic differentiation (<i>F</i> <sub>st</sub> = 0.02-0.44, <i>p</i> &lt; 0.05) and a consistent deficit of heterozygosity (<i>F</i> <sub>is</sub> = 0.248) across populations. In contrast, sequencing of 10,449 bp of chloroplast DNA revealed extremely low variation, with only one SNP detected. Clustering analyses (ADMIXTURE and DAPC) both identified pronounced genetic structure comprising three major clusters (Western, Eastern, and Northern) that broadly correspond to European biogeographic regions. Genetic differentiation was partially explained by geographic distance (3.4%; <i>p</i> = 0.0001; Mantel test), while climatic variables, particularly temperature and precipitation, accounted for 4.2% of genomic variation after controlling for geography (<i>p</i> &lt; 0.0001; redundancy analysis). The observed pattern is consistent with a genotype-environment association along climatic gradients, with 1101 candidate SNPs distributed across 671 loci that were identified as outliers on the constrained axes. Demographic reconstruction revealed distinct evolutionary trajectories among clusters, with the Western cluster showing a more recent expansion. Together, our results suggest that the genetic structure of <i>D. rotundifolia</i> has been shaped by postglacial recolonization, geographic isolation, and climate influence. We highlight the importance of conserving genetic diversity of <i>D. rotundifolia</i> across all three clusters, with particular attention to the divergent Western lineage.</p>",
+  "preprint": false,
+  "open_access": false,
+  "added": "2026-12-03T07:13:44+00:00"
+ },
+ {
+  "id": "MED:43121585",
+  "title": "Climate-Driven Evolutionary Prospects of the Genus <i>Dromiciops</i> (Order Microbiotheria): Assessing Adaptive Potential and Vulnerability Through an Integrative Landscape Genomics Approach",
+  "authors": "Quintero-Galvis JF, Quiroga-Carmona M, Saenz-Agudelo P, Nespolo RF, D'Elía G.",
+  "journal": "Evolutionary applications",
+  "pub_date": "2026-11-30",
+  "doi": "10.1111/eva.70369",
+  "pmid": "43121585",
+  "url": "https://doi.org/10.1111/eva.70369",
+  "epmc_url": "https://europepmc.org/article/MED/43121585",
+  "abstract": "<p>Climate change is reshaping the Valdivian temperate rainforests, yet conservation decisions still rarely incorporate the distribution of adaptive capacity within species. We present an integrative genomic forecasting framework to identify population-level vulnerability in the only living Microbiotherian marsupials, <i>Dromiciops bozinovici</i> and <i>D. gliroides</i>, by combining genotype-environment associations, ecological niche models, the energetics of winter survival, and coalescent-based demographic reconstructions. Using RAD-seq data across the species' ranges, we analyzed the previously described genetic structure: three clusters in <i>D. bozinovici</i> and four in <i>D. gliroides</i>. We detected climate-associated loci linked to temperature and, especially in <i>D. gliroides</i>, precipitation-related gradients. We quantified genomic offset (the predicted mismatch between current adaptive composition and future climates) under contrasting emission scenarios. We integrated it with projected changes in environmental niche suitability, using a Genome-Niche Index, to map regions where maladaptation risk and habitat loss converge. Our forecasts reveal strong within-species heterogeneity: in <i>D. bozinovici</i>, peripheral, mid-elevation populations near the Andean cordillera show the highest genomic vulnerability coupled with future habitat fragmentation, whereas other clusters display comparatively lower mismatch. In <i>D. gliroides</i>, vulnerability is driven largely by shifts in precipitation seasonality, producing widespread increases in genomic offset under high-emission scenarios despite the presence of climatically cool refugia, and highlighting that temperature-only refuge assumptions can be misleading in hyper-humid systems. By integrating evolutionary, ecological, physiological, and demographic information in a single spatially explicit framework, our study pinpoints priority populations for monitoring and management and provides a transferable approach for forecasting climate vulnerability in temperate rainforest endemics.</p>",
+  "preprint": false,
+  "open_access": false,
+  "added": "2026-12-03T07:13:44+00:00"
+ },
+ {
   "id": "PPR:PPR1379856",
   "title": "Hybridisation, introductions and partial genetic incompatibility shape the genomic landscape of expanding brown hares in northern Europe",
   "authors": "Fekete Z, Pimenta J, Marques JP, Farelo L, Goffart S, Alves PC, Melo-Ferreira J, Pohjoismäki JLO.",

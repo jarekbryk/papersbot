@@ -1,5 +1,20 @@
 [
  {
+  "id": "MED:43118647",
+  "title": "Borrelia reservoirs in a German urban setting - the role of small rodents",
+  "authors": "Rapp J, Jordan D, Springer A, Dusch A, Fingerle V, Strube C.",
+  "journal": "Ticks and tick-borne diseases",
+  "pub_date": "2026-12-01",
+  "doi": "10.1016/j.ttbdis.2026.102732",
+  "pmid": "43118647",
+  "url": "https://doi.org/10.1016/j.ttbdis.2026.102732",
+  "epmc_url": "https://europepmc.org/article/MED/43118647",
+  "abstract": "<p>Lyme borreliosis is caused by bacteria of the Borrelia burgdorferi sensu lato complex, which circulate between Ixodes spp. ticks and various vertebrate hosts. In this context, small mammals may play a significant role as pathogen reservoirs. Previous studies detected substantial differences in Borrelia prevalence in Ixodes ricinus between different locations in the urban area of Hanover, Germany. To elucidate the underlying epidemiological relationships, 1749 small mammals were captured at the same 10 urban locations, where prevalence studies in ticks were carried out. The bank vole, Myodes glareolus, accounted for the largest proportion (54.7% [957/1749]), followed by Apodemus spp. (42.1% [737/1749]), different Soricidae (3.0% [53/1749]) and Rattus norvegicus (0.1% [2/1749]). Ear pinna and urinary bladder samples were screened for Borrelia spp. by qPCR, followed by genospecies identification by Reverse Line Blot. Local detection rates in ear pinnae ranged between 6.1% (10/164) and 27.8% (55/198), with an overall prevalence of 15.6% (265/1701), whereas detection rates in bladder tissue ranged between 3.3% (5/151) and 28.0% (52/186), with an overall prevalence of 14.8% (244/1647). Borrelia afzelii dominated in both ear and bladder tissue (96.5% [55/57] and 98.0% [48/49] of differentiated infections). Despite significant prevalence differences between collection sites, no significant correlation between detection rates in ticks and in rodent tissues was observed. This suggests that rodent-Borrelia-tick interactions only contribute to a limited extent to Lyme borreliosis risk at the study sites, as not all Borrelia species are rodent-associated, which underlines the need to consider multiple host species when assessing disease risk in urban areas.</p>",
+  "preprint": false,
+  "open_access": false,
+  "added": "2026-12-03T07:13:44+00:00"
+ },
+ {
   "id": "MED:43052195",
   "title": "Wild Mice and Shrews as Natural Reservoirs of Emerging Tickborne Yezo Virus, Hokkaido, Japan, 2023-2025",
   "authors": "Ito M, Ohari Y, Kojima I, Mimura Y, Mizuma K, Li J, Torisu H, Kamiyama S, Sakiyama T, Mieda H, Matsumoto N, Iijima N, Fujii E, Orba Y, Kawai K, Ohdachi SD, Matsuno K.",
