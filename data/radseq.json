@@ -60,6 +60,21 @@
   "added": "2026-12-04T14:48:45+00:00"
  },
  {
+  "id": "MED:43141969",
+  "title": "assessPool: a flexible pipeline for population genomic analyses of pooled sequencing data",
+  "authors": "Freel EB, Conklin EE, Hoban ML, Kraft DW, Whitney JL, Knapp ISS, Forsman ZH, Toonen RJ.",
+  "journal": "PeerJ",
+  "pub_date": "2026-12-01",
+  "doi": "10.7717/peerj.21932",
+  "pmid": "43141969",
+  "url": "https://doi.org/10.7717/peerj.21932",
+  "epmc_url": "https://europepmc.org/article/MED/43141969",
+  "abstract": "<p>Despite dramatic decreases in high throughput sequencing costs, sequencing the ideal number of individuals for population genetic inference can still be prohibitively expensive. When research questions require only population-level resolution, pooling individual samples before sequencing (pool-seq) can substantially reduce costs while providing accurate allele frequencies of variant loci such as Single Nucleotide Polymorphisms (SNPs). However, analysis of pooled data is comparatively more difficult and less standardized than individual-based analyses. Although several software tools have been developed to handle pool-seq data, most require extensive formatting and/or programming skills to operate. Here we introduce assessPool, a nextflow pipeline for pool-seq analyses with a focus on population structure. assessPool accepts a Variant Call Format (VCF) or sync file and a FASTA-formatted reference, providing a straightforward data exploration tool from restriction site-associated DNA sequencing (RAD) sequencing analysis pipelines such as Stacks, dDocent, ipyrad, or grenepipe. assessPool handles variable numbers of pools and utilizes PoPoolation2, poolfstat, and/or grenedalf to generate locus-by-locus pairwise FST values and associated Fisher's exact test significance as measures of population structure. Starting with an input file designating variant loci and their frequencies, assessPool facilitates several key functionalities for population genetic analyses: (i) filtering SNPs based on adjustable criteria with parameter suggestions for pool-seq data, (ii) organizing data structures for analysis based on input pools, (iii) calculating locus-specific FST values, (iv) generating FST output in a tabular format to facilitate downstream analyses, (v) producing population genomic summary statistics, and (vi) generating interactive plots to visualize and explore data. assessPool is based on nextflow using a containerized subsystem, which enables a simple-to-deploy, scalable, portable, and reusable workflow on any Portable Operating System Interface (POSIX)-compatible system. A pooled dataset sequenced from wild populations is used to showcase the features of the assessPool pipeline for population genomic analyses.</p>",
+  "preprint": false,
+  "open_access": false,
+  "added": "2026-12-06T15:37:56+00:00"
+ },
+ {
   "id": "MED:43121814",
   "title": "Population Genomics Reveals Divergent Lineages Across Europe in the Mire Specialist <i>Drosera rotundifolia</i>",
   "authors": "Kuprina K, Sommer M, Kieninger H, Zörner M, Schnittler M, Bog M.",
