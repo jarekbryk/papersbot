@@ -1,5 +1,20 @@
 [
  {
+  "id": "MED:43145595",
+  "title": "Low interspecific hybridization and niche differentiation facilitate successful formation and persistence of autopolyploid birches",
+  "authors": "Ding J, Leal JL, Wei Y, Lascoux M, Wang N.",
+  "journal": "The New phytologist",
+  "pub_date": "2026-12-06",
+  "doi": "10.1111/nph.71800",
+  "pmid": "43145595",
+  "url": "https://doi.org/10.1111/nph.71800",
+  "epmc_url": "https://europepmc.org/article/MED/43145595",
+  "abstract": "<p>Polyploidization is a major evolutionary transition in plants. Previous hypotheses suggest that low interspecific hybridization rate coupled with geographic isolation favors formation of autopolyploid species. Conversely, high rates of interspecific hybridization and ancestral self-compatibility instead favor allopolyploid establishment. Finally, meiotic stabilization and environmental niche divergence are expected to facilitate polyploid establishment and persistence. To test these hypotheses, we sequenced 500 individuals representing all six extant taxa of Betula section Costatae occurring in China using restriction site-associated DNA sequencing. Three of these taxa are diploid and three are tetraploid. All three tetraploid taxa were shown to be recent autopolyploids, with both Betula albosinensis and Betula utilis originating from diploid Betula ashburneri, whereas Betula ermanii originated from diploid Betula costata. Present-day hybridization rate between B. ashburneri and B. costata was estimated to be negligible. Polyploids and diploids diverge in their ecological niches and genes such as CBP60A, HRS1, REM4.2 and ZYP1, which play key roles in stress response and meiosis, were found to be under selection in the three tetraploid taxa. In summary, polyploidization occurs mostly through autopolyploidy in section Costatae, likely due to a low interspecific hybridization rate among diploid species coupled with ecological differentiation between cytotypes and improved meiotic stability in autopolyploids.</p>",
+  "preprint": false,
+  "open_access": false,
+  "added": "2026-12-08T18:20:05+00:00"
+ },
+ {
   "id": "MED:43136277",
   "title": "Life-history traits may buffer genetic erosion under isolation in mountain sky-island systems",
   "authors": "Collette N, Pinel S, Salvado P, Martin M, Parera J, Oliver X, Pladevall C, Pérez GG, Forey I, Gibert A, Delorme-Hinoux V, Bertrand JAM.",
@@ -58,6 +73,21 @@
   "preprint": false,
   "open_access": true,
   "added": "2026-12-04T14:48:45+00:00"
+ },
+ {
+  "id": "MED:43145975",
+  "title": "Pleistocene Codivergence and Drainage-Mediated Lineage Boundaries in a Florida Snake Species Complex (Colubridae: Tantilla)",
+  "authors": "Genter BW, Sheehy CM, Myers EA.",
+  "journal": "Molecular ecology",
+  "pub_date": "2026-12-01",
+  "doi": "10.1111/mec.70700",
+  "pmid": "43145975",
+  "url": "https://doi.org/10.1111/mec.70700",
+  "epmc_url": "https://europepmc.org/article/MED/43145975",
+  "abstract": "<p>Climatic and geomorphic change can repeatedly fragment and reconnect populations, generating shared episodes of divergence while subsequently reshaping lineage boundaries. The southeastern crowned snakes (Tantilla coronata Baird &amp; Girard, 1853, T. relicta Telford, 1966 and T. oolitica Telford, 1966) are xeric-adapted specialists of typically dry sandy uplands, making them an informative system for testing how repeated changes in xeric-habitat connectivity generated and maintained lineage boundaries across Florida. Here, we use genome-wide ddRADseq data and complementary population- and landscape-genomic analyses to investigate diversification across the complex. We recover geographically structured lineages and find that diversification was temporally clustered, with multiple lineage pairs sharing divergence-time classes rather than representing temporally independent divergence events. Patterns of admixture and effective migration further suggest that subsequent river drainage reorganization differentially reshaped lineage boundaries, leaving some permeable while reinforcing others. Together, these results suggest that processes that generate lineages are not necessarily the same as those maintaining them. More broadly, our results support viewing the Florida peninsula as a continental analogue to island-bank and Pleistocene Aggregate Island Complex systems, where recurrent changes in connectivity generate codivergence across spatially separated populations.</p>",
+  "preprint": false,
+  "open_access": false,
+  "added": "2026-12-08T18:20:05+00:00"
  },
  {
   "id": "MED:43141969",
