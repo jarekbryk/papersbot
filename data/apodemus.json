@@ -1,5 +1,20 @@
 [
  {
+  "id": "MED:43152447",
+  "title": "Molecular survey of tick-borne pathogens in questing Rhipicephalus hibericus adults and in hosts of its immature stages at its type locality",
+  "authors": "Millán J, Muñoz-Hernández C, Rodríguez-Pastor R, Sánchez-Sánchez M, Moraga-Fernández A, Estrada-Peña A, Fernández de Mera IG.",
+  "journal": "Medical and veterinary entomology",
+  "pub_date": "2026-12-08",
+  "doi": "10.1111/mve.70151",
+  "pmid": "43152447",
+  "url": "https://doi.org/10.1111/mve.70151",
+  "epmc_url": "https://europepmc.org/article/MED/43152447",
+  "abstract": "<p>Rhipicephalus hibericus Millán, Rodríguez-Pastor &amp; Estrada-Peña, 2024 (Ixodida: Ixodidae) is a member of the Rhipicephalus sanguineus group that was recently described in the middle Ebro Valley, north-eastern Iberian Peninsula. Micromammals are the almost exclusive hosts of its immature stages. Information on the pathogens potentially transmitted by R. hibericus was virtually non-existent. We investigated the presence of Rickettsia spp., Anaplasmataceae, Piroplasmida and Hepatozoon sp. DNA through diverse Polymerase Chain Reaction protocols in 379 questing adult R. hibericus analysed in 104 pools and in blood or spleen samples of 387 micromammals captured at the type locality, including 205 Algerian mice (Mus spretus Lataste (Rodentia: Muridae)), 115 wood mice (Apodemus sylvaticus Linnaeus (Rodentia: Muridae)), 65 greater white-toothed shrews (Crocidura russula Hermann (Eulipotyphla: Soricidae)) and two rats (Rattus rattus Linnaeus (Rodentia: Muridae)). Ninety-three percent of the tick pools were positive for Rickettsia sp. (minimum infection rate = 25.6%; estimated individual prevalence = 71.9%). Molecular characterisation of 31 ticks individually analysed identified Rickettsia massiliae, a member of the Spotted Fever Group, in all cases. Sequences related to 'Candidatus Anaplasma boleense' were obtained from two tick pools. Six micromammals (1.5%) were positive for R. massiliae DNA, whereas 61 (16%) were positive for Hepatozoon DNA. Prevalence was significantly higher in spleen samples than in blood samples, and in Algerian mice than in the other species. Two sequence types were identified, both clustering with Hepatozoon ayorgbor Sloboda, Kamler, Bulantová, Votýpka &amp; Modrý (Adeleina: Hepatozoidae), a parasite of Squamata for which rodents serve as paratenic hosts. All tick pools and host tissues were negative for piroplasmid DNA. Overall, our results indicate that R. hibericus plays a major role in R. massiliae maintenance, whereas micromammals appear to be less important for its circulation.</p>",
+  "preprint": false,
+  "open_access": false,
+  "added": "2026-12-09T20:53:26+00:00"
+ },
+ {
   "id": "MED:43118647",
   "title": "Borrelia reservoirs in a German urban setting - the role of small rodents",
   "authors": "Rapp J, Jordan D, Springer A, Dusch A, Fingerle V, Strube C.",
