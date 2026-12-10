@@ -1,5 +1,35 @@
 [
  {
+  "id": "MED:43161566",
+  "title": "Detection of Zoonotic Leptospira spp. in Small Mammals From the Iberian Peninsula",
+  "authors": "Cruz AVS, Mehl C, Mateus J, García JT, González-Barrio D, Olea PP, Ruiz-Fons F, Obiegala A, Pfeffer M, Jeske K, Adeyemi OA, Luque-Larena JJ, Queirós J, Mesquita JR, Ulrich RG.",
+  "journal": "Zoonoses and public health",
+  "pub_date": "2026-12-09",
+  "doi": "10.1111/zph.70111",
+  "pmid": "43161566",
+  "url": "https://doi.org/10.1111/zph.70111",
+  "epmc_url": "https://europepmc.org/article/MED/43161566",
+  "abstract": "<p>Small mammals, including rodents and insectivores, occupy diverse natural and artificial environments across the globe and can act as reservoirs for numerous zoonotic pathogens. Synanthropic species are of particular concern because their close association with human habitats increases the likelihood of pathogen transmission to humans and domestic animals. Among these pathogens are Leptospira spp. and several zoonotic viruses, including Old World arenaviruses, orthohantaviruses and hepeviruses. Despite their relevance to public health, data on the occurrence of these pathogens in small mammals from the Iberian Peninsula remain limited. Small mammals were collected in Portugal and Spain. In Portugal, 43 small mammals were captured: 23 in the district of Porto in 2023, and 20 in the district of Beja in 2022. In Spain, 164 small mammals were captured across 11 provinces between 2003 and 2014. All animals from Porto and Spain were screened for Leptospira spp. DNA using a LipL32 real-time polymerase chain reaction (PCR), then identified molecularly through sequencing of the secY gene and multilocus sequence typing (MLST). Subsets of these individuals were screened for zoonotic viruses, including Old World (OW) arenaviruses (e.g., lymphocytic choriomeningitis virus) (n = 75), orthohantaviruses (n = 43) and hepeviruses (n = 36), by broad-spectrum reverse transcription-polymerase chain reaction (RT-PCR) assays. Among the 23 animals captured in Porto, Leptospira spp. DNA was detected in three animals (13.0%; 95% confidence interval, CI: 2.8-33.6). Sequence analysis identified two zoonotic species: L. kirschneri sequence type (ST) 117 in a house mouse (Mus musculus) and an Algerian mouse (Mus spretus), and L. borgpetersenii ST149 in a wood mouse (Apodemus sylvaticus). In the Spanish samples, Leptospira DNA was detected in 15 individuals (9.1%; 95% CI: 5.21-14.64), comprising 11 wood mice, two Algerian mice and two greater white-toothed shrews (Crocidura russula). Sequencing of the secY gene identified three samples (two wood mice and one Algerian mouse) as L. borgpetersenii, two of which (one wood mouse and one Algerian mouse) were further assigned by MLST to ST149. None of the other tested pathogens were detected in any animal from Portugal or Spain. The detection of two zoonotic Leptospira species highlights the potential zoonotic risks associated with rodents and shrews and their roles as pathogen reservoirs. While these findings should be interpreted in light of the study limitations, they underscore the need for more comprehensive pathogen screening and strengthened public health surveillance systems to better assess and mitigate the potential risk of zoonotic transmission from these animals on the Iberian Peninsula.</p>",
+  "preprint": false,
+  "open_access": false,
+  "added": "2026-12-10T22:38:14+00:00"
+ },
+ {
+  "id": "PPR:PPR1388826",
+  "title": "Spatiotemporal characterization of the faecal virome in wild rodents from the United Kingdom",
+  "authors": "Páez-Triana L, Mather E, Ringwaldt E, Raulo A, Mair I, Else K, Knowles S, Bergner L, Mable BK, Faust CL, Raghwani J.",
+  "journal": "bioRxiv",
+  "pub_date": "2026-12-09",
+  "doi": "10.64898/2026.12.08.771052",
+  "pmid": "",
+  "url": "https://doi.org/10.64898/2026.12.08.771052",
+  "epmc_url": "https://europepmc.org/article/PPR/PPR1388826",
+  "abstract": "<p>Wild rodents harbour diverse and dynamic viral communities, which include viruses relevant to human and animal health. Understanding the factors shaping their viromes is therefore an important step in disentangling virus and transmission ecology in wildlife populations. The composition of wild rodent viromes is influenced by several factors, including location, host community structure, and seasonality. However, most studies have focused on single host species, sites, or limited sampling periods, restricting our understanding of how these factors interact to shape wildlife viromes. To address these gaps, we investigated: (1) how viral diversity, abundance, and sharing are influenced by host species and geographic location; (2) the temporal structure of viral community composition; and (3) what the evolutionary relationships of the most abundant viruses suggest about patterns of viral spread and persistence. We collected faecal samples from 79 wild rodents (Apodemus sylvaticus and Mus musculus) across four UK locations, with longitudinal sampling at two sites to capture temporal and seasonal variation. Using a metagenomic and vOTU-based approach, we characterised vertebrate-associated viral communities across pooled samples. We identified 15 vertebrate-associated viral families, dominated by Astroviridae, Coronaviridae, and Picornaviridae, with the latter accounting for more than 90% of viral abundance in our dataset. Viral diversity and abundance varied markedly among sites, host species, and sampling timepoints. We detected seasonal clustering in virome composition, with marked turnover during the autumn-winter transition and notable gains and losses of viral taxa. These findings indicate that host species, geographic location, and season each contribute to structuring rodent virome composition, underscoring the value of multi-site, longitudinal sampling designs for capturing viral community dynamics in wildlife.</p>",
+  "preprint": true,
+  "open_access": false,
+  "added": "2026-12-10T22:38:14+00:00"
+ },
+ {
   "id": "MED:43152447",
   "title": "Molecular survey of tick-borne pathogens in questing Rhipicephalus hibericus adults and in hosts of its immature stages at its type locality",
   "authors": "Millán J, Muñoz-Hernández C, Rodríguez-Pastor R, Sánchez-Sánchez M, Moraga-Fernández A, Estrada-Peña A, Fernández de Mera IG.",
