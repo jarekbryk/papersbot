@@ -75,6 +75,21 @@
   "added": "2026-12-04T14:48:45+00:00"
  },
  {
+  "id": "MED:43167211",
+  "title": "Population Genomics of Large-Bodied African Forest Vipers (Bitis): Differential Roles of Riverine Barriers and Pleistocene Forest Refugia in Driving the Evolution of Broadly Sympatric Sister Lineages",
+  "authors": "Vaughan ER, Greenbaum E, Wüster W, Barlow A, Hall C, Pauwels OSG, Nagy ZT, Nneji LM, Onadeko AB, Ayoola AO, Oladipo SO, Gvoždík V, Badjedjea G, Masudi FM, Jackson K, Ernst R, Chirio L, Trape JF, Kusamba C, Lötters S, Bauer AM, McFarland LN, Musni VM, Lavretsky P.",
+  "journal": "Molecular ecology",
+  "pub_date": "2026-12-01",
+  "doi": "10.1111/mec.70694",
+  "pmid": "43167211",
+  "url": "https://doi.org/10.1111/mec.70694",
+  "epmc_url": "https://europepmc.org/article/MED/43167211",
+  "abstract": "<p>Geologically recent faunal biogeographic trends in Africa's Guineo-Congolian rainforest are largely attributed to the effects of either riverine barriers or Pleistocene forest refugia. We assess five genes (cyt b, ND4, NT3, PRLR and UBN1) and thousands of nuclear loci (ddRAD) to test the riverine barrier and Pleistocene forest refugia hypotheses in two broadly sympatric sister lineages of large-bodied, forest-adapted Bitis vipers: the Gaboon vipers B. gabonica and B. rhinoceros and the rhinoceros viper, B. nasicornis. We conclude that different geographic factors likely drove diversification in these two lineages during the Pliocene and Pleistocene. We recovered the Dahomey Gap and the Niger River Delta as major barriers to gene flow, while neither Pleistocene forest contraction nor other rivers impeded dispersal in B. gabonica and B. rhinoceros. However, for B. nasicornis, repeated distribution contractions into Pleistocene forest refugia provide an adequate explanation for the observed patterns of diversification, and the Dahomey Gap was potentially an important barrier to dispersal in this species as well. Our results suggest B. nasicornis diversified in approximately six refugia, primarily positioned along Africa's Atlantic coast, with one in the interior Congolian forest. Finally, the novel inclusion of the elusive B. heraldica in a time-divergence estimation analysis elucidates the evolutionary origins of the larger, forest-adapted Bitis species of the subgenus Macrocerastes, suggesting that potential forest expansion accompanying the Mid-Miocene Climatic Optimum provided ample new habitat for this lineage to colonize.</p>",
+  "preprint": false,
+  "open_access": false,
+  "added": "2026-12-11T23:26:09+00:00"
+ },
+ {
   "id": "MED:43162131",
   "title": "Adaptive Radiation, Incumbency and Local Ecological Context Drive Dietary Niches in New Guinean Rodents",
   "authors": "Solak HM, Vejmělka F, Okena DS, Bryjova A, Ribas A, Poonlaphdecha S, Moradpour N, Novotny V, Kreisinger J, Cizkova D.",
