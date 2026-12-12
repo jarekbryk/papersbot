@@ -1,5 +1,35 @@
 [
  {
+  "id": "MED:43173273",
+  "title": "Integrating genomic tools to predict climate adaptation and vulnerability across a latitudinal gradient in a Brazilian Atlantic Forest treefrog",
+  "authors": "Pirani RM, Azevedo JAR, Thomaz AT, Carnaval AC, Werneck FP, Alfaro ME.",
+  "journal": "Heredity",
+  "pub_date": "2026-12-11",
+  "doi": "10.1038/s41437-026-00912-y",
+  "pmid": "43173273",
+  "url": "https://doi.org/10.1038/s41437-026-00912-y",
+  "epmc_url": "https://europepmc.org/article/MED/43173273",
+  "abstract": "<p>Understanding how species will respond to rapid environmental change is a central question in conservation biology. Genome-environment association (GEA) and genomic offset analyses offer valuable tools for detecting local adaptation and assessing vulnerability to climate change. In this study, we investigate local adaptation signals and the vulnerability to climate change in Dendropsophus elegans, a widespread treefrog endemic to the Brazilian Atlantic Forest (AF), one of the world's most threatened biodiversity hotspots. Using the Restriction site-Associated DNA sequencing (RAD-sequencing) data from 29 individuals across 25 localities and a reference genome from D. ebraccatus (sister species), we identified 3447 high-quality SNPs. We employed two GEA analyses to detect loci potentially under climatic selection across environmental gradients and estimate genetic offset related to climate change. Our analyses showed evidence of stronger genetic structuring in the northern and southern portions of the forest, and considerable admixture in the central zone. The two GEA methods revealed 12 candidate loci linked to temperature seasonality and precipitation extremes, suggesting populations adapted to local climatic conditions along the AF's latitudinal gradient. Our findings suggest a potential adaptive divergence in D. elegans shaped by local climates. Under this assumption, and by quantifying genomic offset, we identified populations potentially at higher risk of maladaptation under future climate scenarios on the edges of the AF biome, particularly in the southwestern and coastal regions. These results underscore the importance of integrating adaptive genetic variation into conservation planning, particularly in rapidly changing and fragmented landscapes such as the Atlantic Forest.</p>",
+  "preprint": false,
+  "open_access": false,
+  "added": "2026-12-12T22:07:05+00:00"
+ },
+ {
+  "id": "MED:43171361",
+  "title": "Adaptive genomic variation helps to reassess management units of Siberian taimen (Hucho taimen, Salmonidae) in Mongolia and adjacent Russia",
+  "authors": "Batsukh T, Szatmári L, Dechingavaa TA, Sukhanova LV, Bogdanov BE, Byambadash SE, Chuluunbat B, Chananbaatar A, Gankhuyag G, Sramkó G.",
+  "journal": "PloS one",
+  "pub_date": "2026-12-11",
+  "doi": "10.1371/journal.pone.0363050",
+  "pmid": "43171361",
+  "url": "https://doi.org/10.1371/journal.pone.0363050",
+  "epmc_url": "https://europepmc.org/article/MED/43171361",
+  "abstract": "<p>The Siberian taimen (Hucho taimen), a prized species for recreational fishing in Northeast Asia, is increasingly vulnerable due to habitat change and overfishing. Although previous studies using various molecular approaches have provided valuable insights into its population structure, a comprehensive and fine-scale genomic assessment has remained lacking. In this study, we used a Restriction Site-Associated DNA sequencing (RADseq) approach to examine the genetic diversity and structure of Siberian taimen across all major river systems in Mongolia and adjacent regions of Russia. Analyses of genome-wide SNPs corroborated previous evidence for a profound split between populations of the two main drainages, the Pacific Ocean and Arctic Sea drainages. We provide a detailed assessment of genetic structure that identifies a previously undiscovered genetic unit in the Lesser Yenissei basin within the Arctic Sea drainage. We also provide evidence for a watershed shift involving a headwater population of the Angara basin. The newly identified Lesser Yenissei cluster represents an additional conservation-relevant genetic unit within Mongolian taimen, while the unexpected affinity between populations from different watersheds cautions against delineating management units solely on the basis of present-day hydrography. Putatively adaptive loci (5.6%) strongly influenced genetic structure, suggesting that local adaptation may contribute to the distinctiveness of the Lesser Yenissei drainage. Our results indicate the presence of three management units in Mongolia: the Pacific drainage, the Selenge watershed, and the Lesser Yenissei watershed. Recognizing these units has important implications for the conservation management of Siberian taimen in Mongolia, particularly by providing an evidence-based framework for minimizing the risk of outbreeding depression among divergent population clusters. Overall, our results show that genomic data can reveal conservation units that are not evident from present-day hydrography alone, highlighting the need to consider both neutral and putatively adaptive genetic variation in management planning for riverine salmonids.</p>",
+  "preprint": false,
+  "open_access": false,
+  "added": "2026-12-12T22:07:05+00:00"
+ },
+ {
   "id": "MED:43145595",
   "title": "Low interspecific hybridization and niche differentiation facilitate successful formation and persistence of autopolyploid birches",
   "authors": "Ding J, Leal JL, Wei Y, Lascoux M, Wang N.",
