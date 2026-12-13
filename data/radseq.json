@@ -1,5 +1,20 @@
 [
  {
+  "id": "PPR:PPR1391242",
+  "title": "Environment associations and genetic diversity reveal vulnerability to global change for a widespread tree species at risk",
+  "authors": "LoPiccolo KR, Touchette L, Smith ZC, Staton ME, Isabel N, Hamilton JA.",
+  "journal": "bioRxiv",
+  "pub_date": "2026-12-12",
+  "doi": "10.64898/2026.12.10.772959",
+  "pmid": "",
+  "url": "https://doi.org/10.64898/2026.12.10.772959",
+  "epmc_url": "https://europepmc.org/article/PPR/PPR1391242",
+  "abstract": "<p>Predicting population genetic vulnerability to climate change requires quantifying genotype-environment relationships and assessments of the evolutionary potential populations may have to modify those relationships. These assessments often emphasize the relationship between standing genetic variation and above-ground climatic gradients to project genomic offset. However, integrating above- and below-ground genotype-environment associations with estimates of evolutionary potential may identify populations where environmental mismatch coincides with reduced adaptive capacity. Critically endangered black ash (Fraxinus nigra), a widespread, foundational wetland tree threatened by climate change and the invasive emerald ash borer, provides a model system to investigate how integration of population genomics with above- and below-ground environments can identify populations of conservation concern. We characterized genomic structure and population genetic diversity for black ash across its distribution using 76,195 SNPs from ddRADseq. We evaluated the contributions of above- and below-ground environmental gradients to genomic variation and used those relationships to project potential genomic offset under future climates. To identify priorities for regional species conservation, we developed a population genetic vulnerability index combining genetic diversity, inbreeding, effective population size, and genomic offset projections. Genomic structure followed a longitudinal gradient, with above- and below-ground environments influencing the distribution of genomic variation. Below-ground gradients increased the discrepancy between genomic composition projections, particularly in the species' northeastern range, indicating that inclusion of below-ground gradients can modify above-ground genomic turnover projections. Genomic offset was greatest in eastern populations, particularly in Nova Scotia and Newfoundland, where contemporary genomic composition was associated with moisture gradients and is projected to change. These populations also exhibited reduced genetic diversity, smaller effective population size, and increased inbreeding, suggesting reduced evolutionary potential. Overall, integrating population genetic metrics with genomic offset identified populations and regions where limited evolutionary potential coincided with mismatch to future environmental change, informing conservation action for a widespread species at risk.</p>",
+  "preprint": true,
+  "open_access": false,
+  "added": "2026-12-13T21:30:23+00:00"
+ },
+ {
   "id": "MED:43173273",
   "title": "Integrating genomic tools to predict climate adaptation and vulnerability across a latitudinal gradient in a Brazilian Atlantic Forest treefrog",
   "authors": "Pirani RM, Azevedo JAR, Thomaz AT, Carnaval AC, Werneck FP, Alfaro ME.",
@@ -58,6 +73,21 @@
   "preprint": false,
   "open_access": false,
   "added": "2026-12-05T15:35:28+00:00"
+ },
+ {
+  "id": "MED:43177441",
+  "title": "Integrated Characterisation of Four Novel Black Chickpea Lines Developed Through Long-Term Selection in the Venetian Territory",
+  "authors": "Pesce GR, Scariolo F, Giordano M, Giannini V, Ronch FD, Maucieri C, Barcaccia G.",
+  "journal": "Biology",
+  "pub_date": "2026-12-03",
+  "doi": "10.3390/biology15232254",
+  "pmid": "43177441",
+  "url": "https://doi.org/10.3390/biology15232254",
+  "epmc_url": "https://europepmc.org/article/MED/43177441",
+  "abstract": "<p>Considering the emerging cultivation needs under climate warming, populations originating from warmer, drier regions can be evaluated as breeding resources for traditionally cooler areas. In this study, four black chickpea lines originating from a Sicilian population and developed through twelve years of selection in the Venetian territory, Northeast Italy, were characterised using genomic, agronomic and grain quality data. Genetic relationships and within-line variation were assessed using 948 nuclear biallelic SNPs obtained by ddRAD sequencing, together with field measurements collected in 2024. Nei distances and UPGMA identified C1-C4 as the closest pair and C2-C3 as the most distant pair. Pairwise Fst estimates were small; DAPC showed partial separation of C2, while C1, C3 and C4 overlapped. Differences in phenology, biomass allocation and grain composition were also observed, including the highest crude protein content in C4 (23.4% of dry matter), whereas grain yields were not significantly different. Through this integrated characterisation, genetic and phenotypic profiles were documented within material introduced from a Mediterranean environment. A basis was thereby established for further selection and environmental evaluation, through which the potential of these resources to meet changing cultivation requirements in northern Italy can be assessed.</p>",
+  "preprint": false,
+  "open_access": true,
+  "added": "2026-12-13T21:30:23+00:00"
  },
  {
   "id": "MED:43131167",
