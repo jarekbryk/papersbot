@@ -1,5 +1,20 @@
 [
  {
+  "id": "MED:43185999",
+  "title": "Historical biogeography and population genetic structure of the giant gilded catfish (Brachyplatystoma rousseauxii): Expanding Humboldtian connectivity routes between the Orinoco and Amazon River basins",
+  "authors": "Martínez JG, Sanchez-Bernal D, Hernández-Rangel S, Batista J, Caballero SJ, Farias IP, Hrbek T.",
+  "journal": "PloS one",
+  "pub_date": "2026-12-14",
+  "doi": "10.1371/journal.pone.0356301",
+  "pmid": "43185999",
+  "url": "https://doi.org/10.1371/journal.pone.0356301",
+  "epmc_url": "https://europepmc.org/article/MED/43185999",
+  "abstract": "<p>Understanding the evolutionary history of species within a geographic context is key to historical biogeography, as it reveals how geological and climatic changes shaped biodiversity. This is especially important in ecologically significant regions like the Amazon and Orinoco basins. Together, they host the world's greatest freshwater fish diversity (~3,500 species), sharing a common but not yet fully understood evolutionary history. The gilded catfish (Brachyplatystoma rousseauxii), an ancient species widely distributed as a metapopulation in the Neotropics, is an important model for studying past connectivity, divergence, and historical processes shaping fish diversity between these basins. This study analyzed the genetic structure, connectivity routes, and demographic history of B. rousseauxii using nuclear (microsatellite and ddRADseq) and mitochondrial DNA. Population structure analyses and coalescent models indicate that B. rousseauxii populations from the Orinoco and Amazon basins are genetically distinct, with no detectable current gene flow. However, our results support the occurrence of a possible secondary contact event after the divergence, with the Boa Vista population retaining the genetic signal of this process. The ancestral population split occurred at the Rupununi Portal around 2.54 Ma (ddRAD) or 1.31 Ma (mtDNA). Then, the species colonized the Branco and Orinoco Rivers ~1.90 Ma (ddRAD) or 0.6 Ma (mtDNA), rapidly expanding in the Orinoco (&gt;1.3 or &gt;0.29 Ma), while colonization of the Amazon from the Branco River was more recent (≤1.0 or ≤0.15 Ma). Population expansion signal was detected in the Orinoco (~0.20 Ma), whereas the Amazon remained stable. Our findings suggest that the rise of the Vaupés Arch in the Late Miocene does not explain the observed genetic divergence. Likewise, the Casiquiare Canal and Japurá-Guaviare headwaters are not connectivity routes between basins. Instead, the Rupununi Portal, including the recent capture of the Branco River by the Negro River, was the last point of connection and played a key role in shaping B. rousseauxii's distribution. These findings provide insights into Neotropical fish biogeography and the historical configuration of the Orinoco and Amazon basins.</p>",
+  "preprint": false,
+  "open_access": true,
+  "added": "2026-12-16T02:18:12+00:00"
+ },
+ {
   "id": "PPR:PPR1391242",
   "title": "Environment associations and genetic diversity reveal vulnerability to global change for a widespread tree species at risk",
   "authors": "LoPiccolo KR, Touchette L, Smith ZC, Staton ME, Isabel N, Hamilton JA.",
@@ -133,6 +148,21 @@
   "preprint": false,
   "open_access": true,
   "added": "2026-12-04T14:48:45+00:00"
+ },
+ {
+  "id": "MED:43190403",
+  "title": "Hologenomic Analysis of Bacterial and Fungal Communities in the West Nile Virus Vector Culex tarsalis",
+  "authors": "Suh E, Huntley N, van Warmerdam T, Spychalla JP, Nejat N, Rasgon JL.",
+  "journal": "Environmental microbiology",
+  "pub_date": "2026-12-01",
+  "doi": "10.1111/1462-2920.70524",
+  "pmid": "43190403",
+  "url": "https://doi.org/10.1111/1462-2920.70524",
+  "epmc_url": "https://europepmc.org/article/MED/43190403",
+  "abstract": "<p>Microbial communities are influenced by interactions among microbes, host genetics and environment and can affect mosquito pathogen transmission. Here, we characterize genetic differentiation and population structure among natural populations of the West Nile virus (WNV) mosquito vector Culex tarsalis and its associated bacterial and fungal communities. PoolRADSeq identified four mosquito population genetic clusters, consistent with patterns previously identified using microsatellites and RADSeq on individuals. Genetic differentiation on pooled population samples exhibited strong isolation by distance, with linearized FST correlated with geographic distance. Bacterial microbiome composition (16S rRNA V3-V4) grouped mosquitoes into three proposed geographic clusters, each characterized by dominant bacterial taxa (Ralstonia, Pseudomonas, or Zymobacter/Providencia). Clustering was less pronounced in fungal (ITS) communities. Geographic distance was positively correlated with microbiome dissimilarity. Bacterial richness was negatively correlated with temperature and positively correlated with precipitation, whereas fungal richness and diversity were positively correlated with temperature. Population genetics and microbiome composition in Cx. tarsalis are geographically structured, but microbiome divergence did not track host genetic differentiation. Rather, microbial communities were associated with environmental and spatial variation. As microbiota can influence mosquito pathogen transmission, understanding drivers of microbiome variation has important implications for ecology and spread of vector-borne pathogens.</p>",
+  "preprint": false,
+  "open_access": false,
+  "added": "2026-12-16T02:18:12+00:00"
  },
  {
   "id": "MED:43167211",
