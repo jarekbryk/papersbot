@@ -1,5 +1,20 @@
 [
  {
+  "id": "MED:43198801",
+  "title": "Temporal dynamics and coexistence between Eliomys quercinus (garden dormouse) and Apodemus spp. across heterogeneous landscapes",
+  "authors": "Torra A, López-Baucells A, Freixas L, Llanos-Guerrero C.",
+  "journal": "Behavioural processes",
+  "pub_date": "2026-12-16",
+  "doi": "10.1016/j.beproc.2026.105473",
+  "pmid": "43198801",
+  "url": "https://doi.org/10.1016/j.beproc.2026.105473",
+  "epmc_url": "https://europepmc.org/article/MED/43198801",
+  "abstract": "<p>Understanding how small mammals coexist in space and time is essential for assessing their ecological dynamics and conservation needs, particularly in Mediterranean ecosystems undergoing rapid environmental change. We investigated coexistence dynamics between the threatened garden dormouse (Eliomys quercinus) and abundant Apodemus spp. (Apodemus sylvaticus and A. flavicollis) across an altitudinal gradient in three regions of Catalonia (north-eastern Iberian Peninsula). Camera traps were used to quantify daily activity patterns, temporal overlap, and detection index under different environmental and biotic conditions, using separate setups for predators and small mammals. Both rodent species were predominantly nocturnal, with high temporal overlap, and both shifted from unimodal activity in spring and summer to a bimodal pattern in autumn. Under coexistence, they showed high spatial overlap but slight temporal segregation, with Apodemus spp. peaking earlier and E. quercinus later. Predator detection was positively associated with rodent detections, likely reflecting shared habitat use. Tree cover and rocky substrates positively influenced E. quercinus detection, whereas Apodemus spp. showed spatial variation but no consistent relationships with measured habitat variables. Our findings highlight the importance of seasonal dynamics, habitat features, and interspecific interactions in shaping small mammal activity and detection, and reveal the behavioural flexibility of E. quercinus in human-modified landscapes. These results provide new insights into coexistence mechanisms among Mediterranean rodents and emphasise the need for long-term monitoring under land-use change.</p>",
+  "preprint": false,
+  "open_access": false,
+  "added": "2026-12-18T12:41:31+00:00"
+ },
+ {
   "id": "MED:43161566",
   "title": "Detection of Zoonotic Leptospira spp. in Small Mammals From the Iberian Peninsula",
   "authors": "Cruz AVS, Mehl C, Mateus J, García JT, González-Barrio D, Olea PP, Ruiz-Fons F, Obiegala A, Pfeffer M, Jeske K, Adeyemi OA, Luque-Larena JJ, Queirós J, Mesquita JR, Ulrich RG.",
