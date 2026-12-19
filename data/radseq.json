@@ -1,5 +1,20 @@
 [
  {
+  "id": "PPR:PPR1398032",
+  "title": "Widespread clonal lineages in the pine bark beetle Ips acuminatus revealed by a conspecific genome",
+  "authors": "Krovi RS, Dziuk A, Amer NR, Wierzbicka A, Plewa R, Kadej M, Jaworski T, Smolis A, Oczkowicz M, Kajtoch L.",
+  "journal": "bioRxiv",
+  "pub_date": "2026-12-18",
+  "doi": "10.64898/2026.12.17.774887",
+  "pmid": "",
+  "url": "https://doi.org/10.64898/2026.12.17.774887",
+  "epmc_url": "https://europepmc.org/article/PPR/PPR1398032",
+  "abstract": "<p>Abstract In some insects, asexual females persist alongside sexual relatives by using their sperm to trigger egg development, a system called sperm-dependent parthenogenesis or pseudogamy. How such clones are distributed in nature is rarely known. The pine bark beetle Ips acuminatus has diploid sexual and triploid pseudogamous females, known from chromosome counts and sex ratios but never studied with genome-wide markers. We assembled a long-read draft genome of I. acuminatus (236.6 Mb; 96.7% of conserved single-copy genes complete; 20,098 predicted genes) and used it as the reference for double-digest restriction-site-associated DNA sequencing of 200 beetles from ten forests in Poland. Compared with the genome of the congeneric I. typographus, the species' own reference raised the median proportion of mapped reads from 64% to 97%. Among 176 genotyped beetles (33,682 single-nucleotide polymorphisms), 95 (54%) belonged to five clonal lineages of near-identical genotypes, recovered consistently across relatedness thresholds, marker subsets and an independently assembled dataset. Clone members showed allele read ratios shifted towards the triploid expectation (median minor-allele fraction 0.346 versus 0.423 in sexual beetles). The largest lineage occurred in nine forests up to about 600 km apart, and clone frequency ranged from 0% to 91% among forests. Ancestry clustering identified six genetic groups, five of them clonal lineages, whereas sexual beetles formed a single, weakly differentiated gene pool. Unrecognised clones therefore create false population structure. A few widespread clonal lineages dominate many I. acuminatus populations, with consequences for population-genetic studies of partially asexual insects and for understanding outbreaks of this forest pest.</p>",
+  "preprint": true,
+  "open_access": false,
+  "added": "2026-12-19T12:00:30+00:00"
+ },
+ {
   "id": "MED:43185999",
   "title": "Historical biogeography and population genetic structure of the giant gilded catfish (Brachyplatystoma rousseauxii): Expanding Humboldtian connectivity routes between the Orinoco and Amazon River basins",
   "authors": "Martínez JG, Sanchez-Bernal D, Hernández-Rangel S, Batista J, Caballero SJ, Farias IP, Hrbek T.",

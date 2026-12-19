@@ -1,5 +1,35 @@
 [
  {
+  "id": "MED:43209301",
+  "title": "Draft genome sequence of <i>Trypanosoma grosi</i> clone S3 isolated in Hokkaido, Japan",
+  "authors": "Sugi T, Kawai N, Ohari Y, Kojima I, Mizuma K, Li J, Kawai M, Hayashida K, Yamagishi J.",
+  "journal": "Microbiology resource announcements",
+  "pub_date": "2026-12-18",
+  "doi": "10.1128/mra.00651-26",
+  "pmid": "43209301",
+  "url": "https://doi.org/10.1128/mra.00651-26",
+  "epmc_url": "https://europepmc.org/article/MED/43209301",
+  "abstract": "<p>We report the first draft genome sequence of <i>Trypanosoma grosi</i> clone S3 isolated from <i>Apodemus speciosus</i> in Hokkaido, Japan. The assembly comprises 130 contigs (24.3 Mbp, 47.16% GC), with 9,495 protein-coding genes, including 6,649 genes with orthologous group gene(s) in <i>Trypanosoma cruzi</i>.</p>",
+  "preprint": false,
+  "open_access": false,
+  "added": "2026-12-19T12:00:30+00:00"
+ },
+ {
+  "id": "PPR:PPR1397924",
+  "title": "Contrasting microbiome histories reveal distinct microbiome and host epigenetic development in the wood mouse",
+  "authors": "Wolf SE, Bancroft RE, Richards J, Little TJ, Pedersen AB, Sweeny AR.",
+  "journal": "bioRxiv",
+  "pub_date": "2026-12-18",
+  "doi": "10.64898/2026.12.18.775118",
+  "pmid": "",
+  "url": "https://doi.org/10.64898/2026.12.18.775118",
+  "epmc_url": "https://europepmc.org/article/PPR/PPR1397924",
+  "abstract": "<p>A microbiome's past may shape not only how it develops, but also how its host ages. We investigated this possibility in two closely related colonies of wood mice ( Apodemus sylvaticus ) with contrasting microbial histories: Wild-like mice that retain wild-associated gut communities in captivity, whereas Lab-like mice which were established through caesarean rederivation and fostering by conventional laboratory mice ( Mus musculus domesticus ). We assessed gut microbiomes, DNA methylation (DNAm), and epigenetic ageing at weaning and older adults (11 months) in 45 mice. Despite increasing overlap in their core microbiomes, the colonies maintained distinct community compositions. Shannon diversity increased in Wild-like mice, and phylogenetic diversity increased in both colonies over time. Although average epigenetic-ageing rates were comparable, Wild-like mice showed nearly twice the variability in individual ageing slopes and 14% greater genome-wide CpG methylation change, biased towards methylation gains. Mean methylation and methylation entropy also followed different developmental trajectories across colonies. Longitudinal microbiome changes were not significantly associated with methylation reorganization. However, adult microbial composition along one Bray-Curtis gradient was associated with epigenetic age acceleration, accounting for initial epigenetic age. Together, these findings suggest that contrasting microbial histories are associated with distinct patterns of microbial development and host epigenetic variation, without necessarily altering average epigenetic-ageing rates. Whether specific microbial functions contribute to these differences remains a key question for future research.</p>",
+  "preprint": true,
+  "open_access": false,
+  "added": "2026-12-19T12:00:30+00:00"
+ },
+ {
   "id": "MED:43198801",
   "title": "Temporal dynamics and coexistence between Eliomys quercinus (garden dormouse) and Apodemus spp. across heterogeneous landscapes",
   "authors": "Torra A, López-Baucells A, Freixas L, Llanos-Guerrero C.",
