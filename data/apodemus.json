@@ -1,5 +1,20 @@
 [
  {
+  "id": "MED:43216616",
+  "title": "Behavioral responses to selected object features in two wild-caught mouse species, Sylvaemus uralensis and Apodemus agrarius",
+  "authors": "Yurin AM, Solodova EA, Egovtsev NA, Malygin VM, Oleinichenko VY, Pleskacheva MG.",
+  "journal": "Behavioural brain research",
+  "pub_date": "2026-12-19",
+  "doi": "10.1016/j.bbr.2026.116626",
+  "pmid": "43216616",
+  "url": "https://doi.org/10.1016/j.bbr.2026.116626",
+  "epmc_url": "https://europepmc.org/article/MED/43216616",
+  "abstract": "<p>Animals may attend preferentially to stimulus features relevant to their ecological niche, but whether ecological relevance predicts which object features drive exploration in behavioral assays has rarely been tested systematically. We presented two wild-caught mouse species with contrasting ecologies, wood mice (Sylvaemus uralensis), which inhabit forests and regularly climb, and striped field mice (Apodemus agrarius), which occupy more open habitats, with six pairs of objects assembled from standardized components. Within each pair, one researcher-defined target feature differed: height, color, apex shape, aperture presence, or decorative motif. S. uralensis spent less time in the zone of the shortest object and touched and climbed it less than their other objects, in the direction predicted from their arboreal habits. A. agrarius showed no detectable avoidance, but the direct comparison did not establish a difference between species. No other feature produced a detectable preference in either species, including two that we had expected to be salient on general ecological grounds. General ecological reasoning alone therefore did not reliably predict which object features affected exploration. Pairwise testing of objects differing in one target feature provides a practical way to identify potential exploration biases in the animals to be used before selecting objects for memory or novelty assays.</p>",
+  "preprint": false,
+  "open_access": false,
+  "added": "2026-12-21T15:13:14+00:00"
+ },
+ {
   "id": "MED:43209301",
   "title": "Draft genome sequence of <i>Trypanosoma grosi</i> clone S3 isolated in Hokkaido, Japan",
   "authors": "Sugi T, Kawai N, Ohari Y, Kojima I, Mizuma K, Li J, Kawai M, Hayashida K, Yamagishi J.",
