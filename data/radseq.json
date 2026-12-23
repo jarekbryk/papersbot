@@ -1,5 +1,20 @@
 [
  {
+  "id": "MED:43229514",
+  "title": "Integrating morphological and phylogenomic evidence to clarify species boundaries between two narrowly distributed sympatric Astragalus species",
+  "authors": "Brinkley AM, Massatti R, Hodel RGJ.",
+  "journal": "American journal of botany",
+  "pub_date": "2026-12-22",
+  "doi": "10.1002/ajb2.70304",
+  "pmid": "43229514",
+  "url": "https://doi.org/10.1002/ajb2.70304",
+  "epmc_url": "https://europepmc.org/article/MED/43229514",
+  "abstract": "<p>Species delimitation is particularly challenging in plant lineages undergoing recent or rapid radiations because morphological traits may not reflect genetic divergence, or hybridization and/or environmental factors can obscure true evolutionary relationships. Astragalus (Fabaceae) is a hyperdiverse group that offers a rich, relatively untapped system for studying evolutionary processes in morphologically complex and rapidly diversifying plant lineages. Here, we investigated the evolutionary relationships and species boundaries of two currently accepted and morphologically similar Astragalus species endemic to volcanic plateaus of central Utah, A. loanus and A. welshii. Using a joint approach that incorporates ddRADseq data and morphological analyses, we characterized the evolutionary history of the two putative species. We assessed phylogenetic relationships and population structure using ddRADseq data. In concert with our phylogenomic investigation, we collected and statistically analyzed morphological data to assess morphological divergence between the two taxa. Our findings demonstrated there are two distinct species with independent evolutionary trajectories despite superficial morphological similarity and geographic proximity. We found support for reciprocal monophyly of these species along with diagnosable morphological distinctions, solidifying the boundary between these two species. Astragalus loanus, now supported as a distinct entity from Astragalus welshii, warrants significant conservation concern due to an exceptionally narrow geographic distribution and threats to its habitat. Our study reaffirms the utility of reduced-representation, genomic-scale data to resolve relationships in rapidly diverging lineages and highlights the value of integrative approaches for delineating taxonomic boundaries.</p>",
+  "preprint": false,
+  "open_access": false,
+  "added": "2026-12-23T13:44:56+00:00"
+ },
+ {
   "id": "PPR:PPR1398032",
   "title": "Widespread clonal lineages in the pine bark beetle Ips acuminatus revealed by a conspecific genome",
   "authors": "Krovi RS, Dziuk A, Amer NR, Wierzbicka A, Plewa R, Kadej M, Jaworski T, Smolis A, Oczkowicz M, Kajtoch L.",

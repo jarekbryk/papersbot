@@ -1,5 +1,35 @@
 [
  {
+  "id": "MED:43228189",
+  "title": "European wood mouse (Apodemus sylvaticus) resistance to Type I Toxoplasma gondii and IFN-γ-dependent IRG-mediated cell-autonomous immunity",
+  "authors": "Hasegawa F, Saito T, Shamaev N, Ishida A, Nagura G, Shinohara A, Koshimoto C, Nakagawa K, Takashima Y.",
+  "journal": "Parasitology international",
+  "pub_date": "2026-12-22",
+  "doi": "10.1016/j.parint.2026.103433",
+  "pmid": "43228189",
+  "url": "https://doi.org/10.1016/j.parint.2026.103433",
+  "epmc_url": "https://europepmc.org/article/MED/43228189",
+  "abstract": "<p>Toxoplasma gondii is an obligate intracellular parasite that infects a wide range of warm-blooded animals as intermediate hosts, with felids serving as definitive hosts. Among its major clonal lineages, Type I strains are highly virulent to most laboratory mouse strains (Mus musculus). Intensive studies on laboratory mice and rats (Rattus norvegicus) have provided detailed insights into their resistance to Type I T. gondii, but these studies focused on host species in the domestic transmission cycle. In contrast, resistance remains poorly understood for wild rodent species that sustain T. gondii in the sylvatic cycle. To investigate whether such species exhibit resistance, we examined the susceptibility of the European wood mouse (Apodemus sylvaticus) to a Type I T. gondii strain. In experimental infections, BALB/c mice developed severe symptoms and high mortality after exposure to only a single tachyzoite, whereas all A. sylvaticus individuals survived and remained asymptomatic after inoculation with up to 1000 tachyzoites. To explore the mechanism of this resistance, cultured A. sylvaticus-derived cells were stimulated with murine interferon-gamma (IFN-γ) and subsequently infected. IFN-γ treatment upregulated IFN-γ-inducible genes (A. sylvaticus Irgb2 and Cxcl9) and significantly reduced cellular infection rates. Knockdown of immunity-related GTPase (Irg) family genes significantly attenuated the IFN-γ-dependent reduction in infection. These findings demonstrate that A. sylvaticus exhibits resistance to Type I T. gondii infection, likely mediated by IRG-mediated cell-autonomous immunity.</p>",
+  "preprint": false,
+  "open_access": false,
+  "added": "2026-12-23T13:44:56+00:00"
+ },
+ {
+  "id": "MED:43223324",
+  "title": "Contrasting susceptibility to venom of the Japanese Pit Viper between two species of sympatric Apodemus mice: its relation to regional and local predatory records",
+  "authors": "Kodama T.",
+  "journal": "Toxicon : official journal of the International Society on Toxinology",
+  "pub_date": "2026-12-21",
+  "doi": "10.1016/j.toxicon.2026.109404",
+  "pmid": "43223324",
+  "url": "https://doi.org/10.1016/j.toxicon.2026.109404",
+  "epmc_url": "https://europepmc.org/article/MED/43223324",
+  "abstract": "<p>Resistance to snake venom varies among prey species, but its relationship with local predatory interactions remains poorly understood. In northern Tohoku, Japan, the Japanese Pit Viper (Gloydius blomhoffii) preys on two sympatric, congeneric field mice, Apodemus speciosus and A. argenteus. At Takizawa, a local site in the region, field video recordings showed that vipers encountered and attacked A. speciosus more often than A. argenteus. If frequent venom exposure favors resistance, these observations predict lower susceptibility in A. speciosus, whereas the regional diet records from northern Tohoku predict lower susceptibility in the more frequently consumed A. argenteus. To examine these contrasting predictions, I assessed 24-h mortality in wild-caught mice from Takizawa after intraperitoneal injection of pooled local venom. All three A. argenteus died at 2.5 μg/g, whereas all eight A. speciosus tested at 25-75 μg/g survived. At 100 μg/g, four of five A. speciosus died. The estimated 24-h LD<sub>50</sub> for A. speciosus was 86.7 μg/g (95% CI, 57.6-238.6 μg/g). Among Apodemus prey identified to species in viper stomach contents, five of six at Takizawa and two of ten at the other sites were A. speciosus (two-sided Fisher's exact test, P = 0.035). To my knowledge, the present study provides the first experimental evidence of reduced susceptibility to the lethal effects of snake venom in Apodemus. The lower susceptibility of A. speciosus matched the prediction from local encounters and attacks and was consistent with its predominance in local stomach contents. These findings highlight the value of local predatory records when regional diets suggest a different pattern.</p>",
+  "preprint": false,
+  "open_access": false,
+  "added": "2026-12-23T13:44:56+00:00"
+ },
+ {
   "id": "MED:43216616",
   "title": "Behavioral responses to selected object features in two wild-caught mouse species, Sylvaemus uralensis and Apodemus agrarius",
   "authors": "Yurin AM, Solodova EA, Egovtsev NA, Malygin VM, Oleinichenko VY, Pleskacheva MG.",
