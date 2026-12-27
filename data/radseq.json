@@ -180,6 +180,21 @@
   "added": "2026-12-04T14:48:45+00:00"
  },
  {
+  "id": "MED:43242216",
+  "title": "Marine and Terrestrial Diets Are Associated With Distinct Epigenetic Profiles in Alaskan Coastal Wolves",
+  "authors": "Sheldon EL, Lauer ME, Roffler GH, Schrey AW.",
+  "journal": "Ecological applications : a publication of the Ecological Society of America",
+  "pub_date": "2026-12-01",
+  "doi": "10.1002/eap.70395",
+  "pmid": "43242216",
+  "url": "https://doi.org/10.1002/eap.70395",
+  "epmc_url": "https://europepmc.org/article/MED/43242216",
+  "abstract": "<p>Diet is a major determinant of organismal state, with variation in resource use influencing physiology, condition, and fitness. While dietary inference methods provide valuable insights into resource acquisition and assimilation, they offer limited information on the biological consequences of dietary variation. Epigenetic mechanisms such as DNA methylation offer a potential molecular link between ecological conditions and organismal responses, as they can reflect more recent environmental variation than genetic markers. Yet whether DNA methylation can capture dietary variation in wild populations remains largely unexplored. Here, we evaluate DNA methylation as an intrinsic marker of diet in Alexander Archipelago wolves (Canis lupus ligoni), a coastal subspecies that exhibits extensive variation in the use of terrestrial and marine prey. Using DNA metabarcoding and stable isotope analysis, we identified three distinct foraging groups-terrestrial, marine, and mixed-across 152 wolves, and assessed associated DNA methylation patterns using Epi-RAD sequencing. We detected 1263 differentially methylated regions (DMRs) among dietary groups (4.35% of loci screened). Wolves consuming primarily marine prey exhibited widespread hypermethylation (~95% of DMRs), which may reflect differences in dietary intake of marine-derived fatty acids, which are known to influence one-carbon metabolism and methyl-donor availability. Broader validation across predator populations will be necessary to determine whether hypermethylation provides a generalizable signal of marine resource use. Diet-associated DMRs were largely distinct from those linked to neutral genetic variation, indicating that DNA methylation may capture biological variation that is complementary to, rather than dependent on, underlying genetic structure. Together, these findings warrant further investigation into the potential of DNA methylation as a biomarker of dietary variation in natural populations. Functional annotation of diet-associated methylation signals would help determine whether they are linked to physiological pathways such as immune, stress, and metabolic responses, providing deeper insight into how dietary variation is integrated into organismal biology.</p>",
+  "preprint": false,
+  "open_access": false,
+  "added": "2026-12-27T13:12:46+00:00"
+ },
+ {
   "id": "MED:43190403",
   "title": "Hologenomic Analysis of Bacterial and Fungal Communities in the West Nile Virus Vector Culex tarsalis",
   "authors": "Suh E, Huntley N, van Warmerdam T, Spychalla JP, Nejat N, Rasgon JL.",
