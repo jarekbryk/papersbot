@@ -60,6 +60,36 @@
   "added": "2026-12-13T21:30:23+00:00"
  },
  {
+  "id": "MED:43247690",
+  "title": "Species identification in Aspidistra with specific DNA barcoding",
+  "authors": "Xu SH, Zhou CS, Gao M, Zhou H, Gao Q.",
+  "journal": "Frontiers in plant science",
+  "pub_date": "2026-12-11",
+  "doi": "10.3389/fpls.2026.2045550",
+  "pmid": "43247690",
+  "url": "https://doi.org/10.3389/fpls.2026.2045550",
+  "epmc_url": "https://europepmc.org/article/MED/43247690",
+  "abstract": "<p>The genus Aspidistra (Asparagaceae) is a hyper-diverse component of East Asian karst flora, with ca. 240 described species. Widespread morphological convergence, substantial intraspecific floral polymorphism, and recent rapid radiation make morphological-based species delimitation notoriously difficult, while previously published DNA barcode assessments for this genus were limited. This study comprehensively evaluated nine plastid candidate loci across 148 samples representing 51 species. We assessed eight single markers and five multi-locus combinations using genetic-distance statistics, sequence-similarity searches, and phylogenetic reconstruction. Our sampling employed an integrative representative-sampling scheme combining morphological traits, geographic distribution, and published phylogenomic hypotheses. A newly observed erect-rhizome morphotype was documented in A. zhangii. Parsimony-informative (PI) site abundance and indel variation strongly shaped barcode discriminatory power. Within our 51-species dataset, the four-locus combination G4 (ccsA-ndhD + ndhD, petA-psbJ, trnC-petN and trnE-trnT) reached saturated species-level discrimination under maximum-likelihood and sequence-similarity-based evaluation metrics, delivering cost-effective identification performance; by contrast, the eight-locus G8 combination yielded improved resolution for distance-based neighbour-joining analyses and harbors greater sequence-information reserves for future expanded taxon sampling. The empirical evidence for diminishing-marginal-return effects for concatenated plastid markers was observed under the current sampling scope. Noticeable topological incongruence was detected between our plastid-barcode-derived phylogenies and the previously published nuclear RAD-seq species tree, consistent with expected impacts of maternal plastid inheritance, incomplete lineage sorting, and potential plastid introgression in this rapidly-radiating karst genus. This study provides practical molecular resources for germplasm authentication and karst-biodiversity field surveys in Aspidistra, establishing a framework for advancing from candidate loci toward an empirically validated, genus-level barcode.</p>",
+  "preprint": false,
+  "open_access": false,
+  "added": "2026-12-29T14:58:23+00:00"
+ },
+ {
+  "id": "MED:43247156",
+  "title": "QTL mapping, KASP marker development, and candidate gene mining for peach fruit quality traits based on an SNP genetic linkage map",
+  "authors": "Su Z, Yi C, Guo S, Yan J, Cai Z, Li S, Yu M, Xu J, Shen Z.",
+  "journal": "Frontiers in plant science",
+  "pub_date": "2026-12-11",
+  "doi": "10.3389/fpls.2026.2050800",
+  "pmid": "43247156",
+  "url": "https://doi.org/10.3389/fpls.2026.2050800",
+  "epmc_url": "https://europepmc.org/article/MED/43247156",
+  "abstract": "<p>Peach fruit quality traits, such as single fruit weight, organic acid content, and soluble sugar content, are mostly quantitative traits. The genetic mechanisms are complex, making it difficult to precisely identify major-effect loci and core functional genes. This study employed an F1 hybrid population of 198 individuals derived from the cross 'ZY2-14' × 'Nanguitao 1' to systematically analyze the inheritance of 12 important agronomic traits over two consecutive years. The results showed that all 12 traits exhibited extensive segregation in the F1 population, with sorbitol, malic acid, citric acid, and total acid displaying skewed normal distributions, suggesting the possible involvement of major genes. Using ddRAD-seq technology, 20, 352 high-quality SNPs were identified, and a high-density genetic linkage map comprising 1, 732 SNP markers was constructed. A total of 44 QTLs associated with peach fruit quality were detected. Notably, QTLs for development period, sucrose, glucose, and fructose co-localized on Chr04, while those for malic acid, citric acid, and total acid co-localized on Chr05. KASP markers Chr05_677814 and Chr05_1022784 were validated in 200 peach natural accessions, and their genotypes were significantly associated with malic acid, citric acid, and total acid contents, demonstrating their utility for early screening of organic acid content. Furthermore, integrating comparative transcriptomic data from two differential varieties, 85 putative candidate genes were identified within the QTL intervals, involving pathways related to transcriptional regulation, hormone signaling, and sugar-acid metabolism. This study provides major QTL intervals, practical KASP markers, and important candidate genes for peach fruit quality improvement, laying a theoretical foundation for marker-assisted breeding.</p>",
+  "preprint": false,
+  "open_access": false,
+  "added": "2026-12-29T14:58:23+00:00"
+ },
+ {
   "id": "MED:43173273",
   "title": "Integrating genomic tools to predict climate adaptation and vulnerability across a latitudinal gradient in a Brazilian Atlantic Forest treefrog",
   "authors": "Pirani RM, Azevedo JAR, Thomaz AT, Carnaval AC, Werneck FP, Alfaro ME.",
