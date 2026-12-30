@@ -1,5 +1,20 @@
 [
  {
+  "id": "PPR:PPR1404683",
+  "title": "Comparative phylogeography reveals the evolutionary history of a gastrointestinal parasite and its main host",
+  "authors": "Olarewaju AE, Bryk J, Ayansola VI, Henttonen H, Sadkowski D, Dunn A, Rybińska A, Kloch A.",
+  "journal": "bioRxiv",
+  "pub_date": "2026-12-22",
+  "doi": "10.64898/2026.12.20.775573",
+  "pmid": "",
+  "url": "https://doi.org/10.64898/2026.12.20.775573",
+  "epmc_url": "https://europepmc.org/article/PPR/PPR1404683",
+  "abstract": "<p>Parasites often exhibit limited dispersal ranges depending on their host, especially host specific parasites with direct life cycles. After the last glacial maximum (LGM), hosts and their parasites’ spatial genetic structure have been affected by the post-glacial migratory pattern. The post-glacial recolonization pattern of many vertebrates has been well studied. However, the evolutionary histories of most gastrointestinal nematodes remain poorly understood. Here, we present a comparative population genomic and phylogeographic analysis of the parasitic nematode Heligmosomum mixtum and its primary host, the bank vole ( Myodes glareolus ). Using QuaddRAD sequencing, a restriction site-associated DNA sequencing approach, we analyzed 1,654 single-nucleotide polymorphisms (SNPs) of 109 H. mixtum and 12,346 SNPs of 290 M. glareolus sampled across Poland, the Czech Republic, and Finland. We compared the results with the mitochondrial cytB dataset. Our results revealed that H. mixtum populations exhibit stronger population structure, greater genetic differentiation, and lower genetic diversity than their hosts. We detected a distinct clustering of two sites in Northern Finland and greater mixing and gene flow across southern Finland and Central Europe in the parasites, which is also mirrored in the host. We detected significant co-phylogenetic signals in both datasets, providing evidence for a coupled evolutionary history. We further observed that bank vole populations from the Western lineage were infected with lower prevalence, with Czech populations being uninfected. To conclude, H. mixtum parasites have a concordant spatial genetic structure with their host, and it is driven uniquely and jointly by both geography and host genetic structure.</p>",
+  "preprint": true,
+  "open_access": false,
+  "added": "2026-12-30T14:16:41+00:00"
+ },
+ {
   "id": "MED:43229514",
   "title": "Integrating morphological and phylogenomic evidence to clarify species boundaries between two narrowly distributed sympatric Astragalus species",
   "authors": "Brinkley AM, Massatti R, Hodel RGJ.",
