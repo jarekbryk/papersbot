@@ -1,5 +1,20 @@
 [
  {
+  "id": "MED:43259361",
+  "title": "Genome-Resolved Characterization of Six Bartonella grahamii Isolates from Apodemus agrarius in Gwangju, South Korea: Exploratory Analyses of Phylogenomic Relationships, Virulence-Associated Genes, and Antimicrobial Susceptibility",
+  "authors": "Lee CD, Lee G, Choi J, Moon HJ, Ryu EH, Kim Y, Kim SH, Baek YB, Yoo DS, Lee JB, Park SI, Oh C, Kim MS, Hwang SD, Park JG.",
+  "journal": "Vector borne and zoonotic diseases (Larchmont, N.Y.)",
+  "pub_date": "2026-12-30",
+  "doi": "10.1177/15303667261520011",
+  "pmid": "43259361",
+  "url": "https://doi.org/10.1177/15303667261520011",
+  "epmc_url": "https://europepmc.org/article/MED/43259361",
+  "abstract": "<p>Bartonella grahamii is a rodent-associated Bartonella species that has been implicated in a limited number of human infections. Given limited genome-resolved data from South Korea, we explored phylogenomic relationships, putative virulence-associated genes, antimicrobial susceptibility, and annotation-based antimicrobial resistance (AMR) candidates in Gwangju isolates. Small mammals were captured in Gwangju, South Korea, and B. grahamii was isolated from spleen tissues of Apodemus agrarius. Whole-genome sequencing was performed on six isolates using PacBio HiFi technology. We conducted core-genome phylogenetic analysis, Virulence Factor Database (VFDB)-based screening for putative virulence-associated homologues, phenotypic antimicrobial susceptibility testing (AST), and annotation-based screening of putative AMR-associated candidates. B. grahamii was isolated from 22/58 small mammals (37.9%), all A. agrarius (22/54, 40.7%). The six Gwangju isolates grouped with reference to B. grahamii genomes. VFDB-based screening detected homologues of acpXL, bepA-C, VirB/VirD4-type IV secretion system components, and Trw-associated loci, while isolate-specific differences among individual Trw paralogs were not interpreted without locus-level validation. Minimum inhibitory concentration testing showed a range of susceptibility patterns across the 16 antimicrobial agents examined; because validated B. grahamii-specific clinical breakpoints or epidemiological cut-off values are unavailable, these findings were interpreted descriptively rather than as categorical resistance or multidrug resistance. Annotation-based screening identified shared efflux-related annotations, closely related transporter annotations assigned under different labels, and conserved GyrA 91 Ala and ParC 89 Ala residues among the six sequenced isolates; these observations were considered hypothesis-generating rather than evidence of resistance mechanisms. These findings provide an initial local genomic and antimicrobial susceptibility dataset for B. grahamii isolates recovered from Apodemus agrarius in Gwangju, South Korea. The observed phylogenomic relationships, virulence-associated gene profiles, and antimicrobial susceptibility patterns should be interpreted within the limited geographic and genomic sampling of this study and warrant further investigation using broader sampling and additional genomic, phenotypic, and functional analyses.</p>",
+  "preprint": false,
+  "open_access": false,
+  "added": "2026-12-31T14:29:00+00:00"
+ },
+ {
   "id": "MED:43228189",
   "title": "European wood mouse (Apodemus sylvaticus) resistance to Type I Toxoplasma gondii and IFN-γ-dependent IRG-mediated cell-autonomous immunity",
   "authors": "Hasegawa F, Saito T, Shamaev N, Ishida A, Nagura G, Shinohara A, Koshimoto C, Nakagawa K, Takashima Y.",
