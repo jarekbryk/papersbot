@@ -1,5 +1,35 @@
 [
  {
+  "id": "MED:42919031",
+  "title": "Development and Applications of Single Nucleotide Polymorphisms (SNPs) for the Improvement of Fiber Traits in Cotton Crops",
+  "authors": "Natarajan TP, Murugesan G, Sivakumar JS, Gurusamy D, Mogilicherla K, Krishnan V.",
+  "journal": "Methods in molecular biology (Clifton, N.J.)",
+  "pub_date": "2027-01-01",
+  "doi": "10.1007/978-1-0716-5663-1_25",
+  "pmid": "42919031",
+  "url": "https://doi.org/10.1007/978-1-0716-5663-1_25",
+  "epmc_url": "https://europepmc.org/article/MED/42919031",
+  "abstract": "<p>Single-nucleotide polymorphisms (SNPs) are among the most stable and widely used molecular markers in plant genomics and breeding. Especially in cotton (Gossypium hirsutum L.), SNP markers play a critical role in identifying genetic variations associated with different development traits such as fiber length, strength, micronaire, and elongation. This chapter describes the workflow of SNP marker development in a comprehensive manner targeting fiber development in cotton. The process is initiated by high-quality genomic DNA isolation followed by sequencing carried out through high-throughput sequencing approaches such as Whole Genome Sequencing (WGS), Genotyping-by-Sequencing (GBS), and Restriction Site-Associated DNA Sequencing (RAD-seq). Using the reference genome Gossypium hirsutum L., the sequencing reads are subjected to various bioinformatics analyses such as quality control, alignment, and SNP calling to identify true SNPs. Functional SNPs associated with genes are prioritized for further analysis. Selected SNPs are validated through PCR amplification and sequencing, followed by conversion into markers for accurate genotyping of germplasm and breeding populations. Overall, this protocol provides the discovery and validation of SNP markers for fiber development in cotton. Consequently, the validated markers are effectively applied in genetic studies, QTL mapping, and marker-assisted breeding strategies aimed at improving fiber quality traits in cotton.</p>",
+  "preprint": false,
+  "open_access": false,
+  "added": "2027-01-01T14:55:39+00:00"
+ },
+ {
+  "id": "MED:42919021",
+  "title": "Development of Single-Nucleotide Polymorphism (SNP) Markers in Sesame (Sesamum indicum L.)",
+  "authors": "Kouighat M, Nabloussi A.",
+  "journal": "Methods in molecular biology (Clifton, N.J.)",
+  "pub_date": "2027-01-01",
+  "doi": "10.1007/978-1-0716-5663-1_15",
+  "pmid": "42919021",
+  "url": "https://doi.org/10.1007/978-1-0716-5663-1_15",
+  "epmc_url": "https://europepmc.org/article/MED/42919021",
+  "abstract": "<p>Sesame (Sesamum indicum L.) is an important oilseed crop with considerable agronomic potential, widely cultivated across tropical and subtropical regions. Despite its substantial economic value, genomic research in sesame has progressed more slowly than in major staple crops. The advent of high-throughput single-nucleotide polymorphism (SNP) markers has markedly advanced sesame breeding by enabling the development of dense genetic linkage maps, genome-wide association studies (GWAS), and marker-assisted selection (MAS). This chapter presents detailed protocols for SNP discovery and validation in sesame using next-generation sequencing (NGS) approaches, specifically genotyping-by-sequencing (GBS) and double-digest restriction-site associated DNA sequencing (ddRAD-seq). It provides step-by-step methods for extracting high-quality DNA from tissues rich in polysaccharides and polyphenols, constructing sequencing libraries, performing bioinformatic filtering, and validating SNPs using Kompetitive allele specific PCR (KASP) and high-resolution melting (HRM) analysis. Particular emphasis is placed on troubleshooting common challenges related to DNA quality, restriction enzyme digestion efficiency, and the optimization of bioinformatic parameters to achieve a sufficient number of reliable SNP calls across the sesame genome.</p>",
+  "preprint": false,
+  "open_access": false,
+  "added": "2027-01-01T14:55:39+00:00"
+ },
+ {
   "id": "PPR:PPR1404683",
   "title": "Comparative phylogeography reveals the evolutionary history of a gastrointestinal parasite and its main host",
   "authors": "Olarewaju AE, Bryk J, Ayansola VI, Henttonen H, Sadkowski D, Dunn A, Rybińska A, Kloch A.",
